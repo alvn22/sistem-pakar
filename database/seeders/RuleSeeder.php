@@ -64,7 +64,6 @@ class RuleSeeder extends Seeder
             Rule::create([
                 'penyakit_id' => $penyakit->id,
                 'gejala_id' => $gejala->id,
-                'bobot' => 1
             ]);
         }
     }
